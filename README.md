@@ -104,7 +104,7 @@ La columna de la derecha dice qué lleva el plugin de ForSampling; el de Gesia l
 
 | Skill | Qué hace | Entregable | ForSampling |
 |---|---|---|---|
-| **Revisión del contenido de la memoria** | Contesta el cuestionario de cuentas anuales a partir de las cuentas en PDF, justificando cada respuesta | Excel para importar en Gesia + papel en Word | — |
+| **Revisión del contenido de la memoria** | Contesta el cuestionario de cuentas anuales a partir de las cuentas en PDF, justificando cada respuesta, y cuadra el balance, la cuenta de resultados y los cuadros de la memoria con el saldo auditado del expediente | Excel para importar en Gesia + papel en Word | — |
 | **Estados financieros** | Balance y cuenta de resultados comparados de los ejercicios cargados, con la conciliación de lo que presenta el cliente a lo auditado —epígrafe a epígrafe y cuenta a cuenta—, el movimiento del patrimonio neto, y el estado de flujos de efectivo del módulo EFE con sus ajustes. Cuando no hay ningún ajuste aprobado, propone los importes cuyo criterio puede contrastar y lo entrega marcado como borrador | Cuatro papeles de trabajo en Excel | — |
 | **Prueba de cumplimiento (ForSampling)** | Localiza el documento de cada elemento de la muestra, comprueba lo que el documento sostiene y propone el veredicto por atributo | Papel de trabajo en Excel | Sí |
 | **Prueba MUM (ForSampling)** | Mide el importe que sostiene cada factura de la muestra y propone el saldo según auditoría, el error y la tasa de error | Papel de trabajo en Excel | Sí |
@@ -161,7 +161,7 @@ que acabe.
 
 ## Versión publicada
 
-**2.1.6**, con el programa que lee el expediente en la **1.28.2**.
+**2.1.7**, con el programa que lee el expediente en la **1.28.2**.
 
 Lo que conviene saber para usarlo con criterio, porque es lo que no se puede deducir mirando
 el resultado:
